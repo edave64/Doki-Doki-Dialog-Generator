@@ -27,8 +27,8 @@ importers:
   .:
     dependencies:
       '@edave64/dddg-repo-filters':
-        specifier: ^0.4.0
-        version: 0.4.0
+        specifier: ^0.5.0
+        version: 0.5.0
       '@edave64/doki-doki-dialog-generator-pack-format':
         specifier: ^2.1.0
         version: 2.1.0
@@ -363,8 +363,8 @@ packages:
     resolution: {integrity: sha512-Vd/9EVDiu6PPJt9yAh6roZP6El1xHrdvIVGjyBsHR0RYwNHgL7FJPyIIW4fANJNG6FtyZfvlRPpFI4ZM/lubvw==}
     engines: {node: '>=18'}
 
-  '@edave64/dddg-repo-filters@0.4.0':
-    resolution: {integrity: sha512-GGedEOpM1kjzcaKNc4q8fgbK+z82MENFUCRWLWllHE/rvmjdHM1eqwqRmiwVQAMOYtEDjbow4etrsIsFDuKJ5Q==, tarball: https://npm.pkg.github.com/download/@edave64/dddg-repo-filters/0.4.0/67342a6c519baadf4e5e1436f595ecbd6cffd39c}
+  '@edave64/dddg-repo-filters@0.5.0':
+    resolution: {integrity: sha512-dKEiU8zgNcQIYWdNXxLv6Y3n2paNsTsSsEs75E0fNk0qlI3hSqSoqIutMjwxWWSTju7URRkCDfh/jDgLtma9GQ==, tarball: https://npm.pkg.github.com/download/@edave64/dddg-repo-filters/0.5.0/331dbe2dae4c4c27f1c1d33e130a870ed09f8fae}
 
   '@edave64/doki-doki-dialog-generator-pack-format@2.1.0':
     resolution: {integrity: sha512-MnwCLa6skskrIXYpRZUshTQmGwSC4ht0jX/81xjH+wjGTk0Z9g+tZJKgilReMNBb3kWnQqfFQ/a2mSvsLg2pcQ==, tarball: https://npm.pkg.github.com/download/@edave64/doki-doki-dialog-generator-pack-format/2.1.0/ed8f0ac533ce8baa7d185b4d71858343bda380b9}
@@ -1197,8 +1197,8 @@ packages:
   core-util-is@1.0.3:
     resolution: {integrity: sha512-ZQBvi1DcpJ4GDqanjucZ2Hj3wEO5pZDS89BWbkcrvdxksJorwUDDZamX9ldFkp9aw2lmBDLgkObEA4DWNJ9FYQ==}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   cssesc@3.0.0:
@@ -2862,7 +2862,7 @@ snapshots:
 
   '@csstools/css-tokenizer@3.0.4': {}
 
-  '@edave64/dddg-repo-filters@0.4.0': {}
+  '@edave64/dddg-repo-filters@0.5.0': {}
 
   '@edave64/doki-doki-dialog-generator-pack-format@2.1.0': {}
 
@@ -3636,7 +3636,7 @@ snapshots:
 
   core-util-is@1.0.3: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -3800,7 +3800,7 @@ snapshots:
       '@humanwhocodes/retry': 0.4.3
       '@types/estree': 1.0.8
       ajv: 6.15.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@8.1.1)
       escape-string-regexp: 4.0.0
       eslint-scope: 9.1.2
@@ -3899,7 +3899,7 @@ snapshots:
 
   foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   fsevents@2.3.2:
@@ -4206,7 +4206,7 @@ snapshots:
   npm-run-all2@7.0.2:
     dependencies:
       ansi-styles: 6.2.3
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       memorystream: 0.3.1
       minimatch: 10.2.6
       pidtree: 0.6.0
